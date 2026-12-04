@@ -58,7 +58,7 @@ Here are some ideas to get you started:
 </p>
 
 <details>
-<summary>Show more (9 repositories)</summary>
+<summary>Show more (10 repositories)</summary>
 
 | Repository | Stars | Language | Description |
 |:---|:---:|:---:|:---|
@@ -68,6 +68,7 @@ Here are some ideas to get you started:
 | [**ZLMediaKit/pymkui**](https://github.com/ZLMediaKit/pymkui) | 212 | JavaScript | Python实现的ZLMediaKit后台管理网站和系统 |
 | [**frankie567/pwdlib**](https://github.com/frankie567/pwdlib) | 187 | Python | Modern password hashing for Python |
 | [**pdm-project/pdm-backend**](https://github.com/pdm-project/pdm-backend) | 89 | Python | The build backend used by PDM that supports latest packaging standards. |
+| [**pdm-project/dep-logic**](https://github.com/pdm-project/dep-logic) | 29 | Python | Python dependency specifications supporting logical operations |
 | [**tortoise/asyncodbc**](https://github.com/tortoise/asyncodbc) | 17 | Python | Forked from aioodbc and make improvement |
 | [**tortoise/pypika-tortoise**](https://github.com/tortoise/pypika-tortoise) | 10 | Python | Forked from pypika and streamline just for tortoise-orm |
 | [**tortoise/tortoise.github.io**](https://github.com/tortoise/tortoise.github.io) | 3 | HTML | Docs of TortoiseORM |
