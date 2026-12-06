@@ -54,7 +54,7 @@ Here are some ideas to get you started:
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=67d47857f365" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=26c85686f147" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -64,7 +64,7 @@ Here are some ideas to get you started:
 |:---|:---:|:---:|:---|
 | [**sabuhish/fastapi-mail**](https://github.com/sabuhish/fastapi-mail) | 1.0k | Python | Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk) |
 | [**TheKevJames/coveralls-python**](https://github.com/TheKevJames/coveralls-python) | 573 | Python | Show coverage stats online via coveralls.io |
-| [**long2ice/asyncmy**](https://github.com/long2ice/asyncmy) | 400 | Python | The fastest asyncio MySQL/MariaDB driver — Cython-powered protocol core, aiomysql-compatible API, b… |
+| [**long2ice/asyncmy**](https://github.com/long2ice/asyncmy) | 401 | Python | The fastest asyncio MySQL/MariaDB driver — Cython-powered protocol core, aiomysql-compatible API, b… |
 | [**ZLMediaKit/pymkui**](https://github.com/ZLMediaKit/pymkui) | 212 | JavaScript | Python实现的ZLMediaKit后台管理网站和系统 |
 | [**frankie567/pwdlib**](https://github.com/frankie567/pwdlib) | 187 | Python | Modern password hashing for Python |
 | [**pdm-project/pdm-backend**](https://github.com/pdm-project/pdm-backend) | 89 | Python | The build backend used by PDM that supports latest packaging standards. |
