@@ -54,7 +54,7 @@ Here are some ideas to get you started:
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=785101198959" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=1b44f39090c6" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -63,7 +63,7 @@ Here are some ideas to get you started:
 | Repository | Stars | Language | Description |
 |:---|:---:|:---:|:---|
 | [**sabuhish/fastapi-mail**](https://github.com/sabuhish/fastapi-mail) | 1.0k | Python | Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk) |
-| [**TheKevJames/coveralls-python**](https://github.com/TheKevJames/coveralls-python) | 573 | Python | Show coverage stats online via coveralls.io |
+| [**TheKevJames/coveralls-python**](https://github.com/TheKevJames/coveralls-python) | 574 | Python | Show coverage stats online via coveralls.io |
 | [**long2ice/asyncmy**](https://github.com/long2ice/asyncmy) | 401 | Python | The fastest asyncio MySQL/MariaDB driver — Cython-powered protocol core, aiomysql-compatible API, b… |
 | [**ZLMediaKit/pymkui**](https://github.com/ZLMediaKit/pymkui) | 212 | JavaScript | Python实现的ZLMediaKit后台管理网站和系统 |
 | [**frankie567/pwdlib**](https://github.com/frankie567/pwdlib) | 188 | Python | Modern password hashing for Python |
