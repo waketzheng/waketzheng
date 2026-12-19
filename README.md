@@ -54,7 +54,7 @@ Here are some ideas to get you started:
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=1b44f39090c6" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=3539eeac3169" alt="Top Contributed Repos" />
 </p>
 
 <details>
