@@ -54,7 +54,7 @@ Here are some ideas to get you started:
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=3539eeac3169" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=15e819ac8e1e" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -66,7 +66,7 @@ Here are some ideas to get you started:
 | [**TheKevJames/coveralls-python**](https://github.com/TheKevJames/coveralls-python) | 579 | Python | Show coverage stats online via coveralls.io |
 | [**long2ice/asyncmy**](https://github.com/long2ice/asyncmy) | 401 | Python | The fastest asyncio MySQL/MariaDB driver — Cython-powered protocol core, aiomysql-compatible API, b… |
 | [**ZLMediaKit/pymkui**](https://github.com/ZLMediaKit/pymkui) | 212 | JavaScript | Python实现的ZLMediaKit后台管理网站和系统 |
-| [**frankie567/pwdlib**](https://github.com/frankie567/pwdlib) | 188 | Python | Modern password hashing for Python |
+| [**frankie567/pwdlib**](https://github.com/frankie567/pwdlib) | 187 | Python | Modern password hashing for Python |
 | [**pdm-project/pdm-backend**](https://github.com/pdm-project/pdm-backend) | 88 | Python | The build backend used by PDM that supports latest packaging standards. |
 | [**pdm-project/dep-logic**](https://github.com/pdm-project/dep-logic) | 29 | Python | Python dependency specifications supporting logical operations |
 | [**tortoise/asyncodbc**](https://github.com/tortoise/asyncodbc) | 17 | Python | Forked from aioodbc and make improvement |
