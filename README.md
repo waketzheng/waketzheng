@@ -54,7 +54,7 @@ Here are some ideas to get you started:
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=edc9aeab046f" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=3f6e1f798a09" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -70,7 +70,7 @@ Here are some ideas to get you started:
 | [**pdm-project/pdm-backend**](https://github.com/pdm-project/pdm-backend) | 88 | Python | The build backend used by PDM that supports latest packaging standards. |
 | [**pdm-project/dep-logic**](https://github.com/pdm-project/dep-logic) | 29 | Python | Python dependency specifications supporting logical operations |
 | [**tortoise/asyncodbc**](https://github.com/tortoise/asyncodbc) | 17 | Python | Forked from aioodbc and make improvement |
-| [**tortoise/pypika-tortoise**](https://github.com/tortoise/pypika-tortoise) | 10 | Python | Forked from pypika and streamline just for tortoise-orm |
+| [**tortoise/pypika-tortoise**](https://github.com/tortoise/pypika-tortoise) | 11 | Python | Forked from pypika and streamline just for tortoise-orm |
 | [**tortoise/tortoise.github.io**](https://github.com/tortoise/tortoise.github.io) | 3 | HTML | Docs of TortoiseORM |
 
 </details>
