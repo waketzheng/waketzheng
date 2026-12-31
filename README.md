@@ -54,7 +54,7 @@ Here are some ideas to get you started:
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-  <img src="/metrics.plugin.contributions.svg?v=3f6e1f798a09" alt="Top Contributed Repos" />
+  <img src="/metrics.plugin.contributions.svg?v=b017732cb95e" alt="Top Contributed Repos" />
 </p>
 
 <details>
@@ -63,8 +63,8 @@ Here are some ideas to get you started:
 | Repository | Stars | Language | Description |
 |:---|:---:|:---:|:---|
 | [**sabuhish/fastapi-mail**](https://github.com/sabuhish/fastapi-mail) | 1.0k | Python | Fastapi mail system sending mails(individual, bulk) attachments(individual, bulk) |
-| [**TheKevJames/coveralls-python**](https://github.com/TheKevJames/coveralls-python) | 579 | Python | Show coverage stats online via coveralls.io |
-| [**long2ice/asyncmy**](https://github.com/long2ice/asyncmy) | 402 | Python | The fastest asyncio MySQL/MariaDB driver — Cython-powered protocol core, aiomysql-compatible API, b… |
+| [**TheKevJames/coveralls-python**](https://github.com/TheKevJames/coveralls-python) | 580 | Python | Show coverage stats online via coveralls.io |
+| [**long2ice/asyncmy**](https://github.com/long2ice/asyncmy) | 403 | Python | The fastest asyncio MySQL/MariaDB driver — Cython-powered protocol core, aiomysql-compatible API, b… |
 | [**ZLMediaKit/pymkui**](https://github.com/ZLMediaKit/pymkui) | 215 | JavaScript | Official web management UI for ZLMediaKit, built on its Python plugin system. Python实现的ZLMediaKit后台… |
 | [**frankie567/pwdlib**](https://github.com/frankie567/pwdlib) | 189 | Python | Modern password hashing for Python |
 | [**pdm-project/pdm-backend**](https://github.com/pdm-project/pdm-backend) | 88 | Python | The build backend used by PDM that supports latest packaging standards. |
